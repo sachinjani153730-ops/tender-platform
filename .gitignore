@@ -1,10 +1,43 @@
+# Dependencies
 node_modules/
+.venv/
+__pycache__/
+*.py[cod]
+
+# Builds & caches
 .next/
 dist/
+build/
+coverage/
+*.tsbuildinfo
+
+# Environment & secrets (NEVER commit real secrets)
 .env
 .env.*
 !.env.example
-__pycache__/
-.venv/
+secrets/
+*.pem
+*.key
+*.pfx
+
+# Uploaded files, local storage & DB dumps
 uploads/
+storage/
+*.dump
+*.bak
+*.sql.gz
+
+# Logs & temp
 *.log
+tmp/
+temp/
+
+# Testing artifacts
+playwright-report/
+test-results/
+
+# OS / IDE
+Thumbs.db
+Desktop.ini
+.DS_Store
+.vscode/*.log

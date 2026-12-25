@@ -1,0 +1,20 @@
+{
+  "name": "tender-platform",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Product 1 — Customer-Facing AI-Powered Tender Intelligence Platform for India",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "dev:api": "npm --workspace=apps/api run start:dev",
+    "dev:web": "npm --workspace=apps/web run dev",
+    "build": "npm --workspaces --if-present run build",
+    "test": "npm --workspaces --if-present run test",
+    "db:migrate": "npm --workspace=apps/api run db:migrate"
+  }
+}
